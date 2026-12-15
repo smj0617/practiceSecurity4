@@ -1,8 +1,8 @@
-# praticeSecurity4 스프링부트 인증·인가 (53~75강)
+# practiceSecurity4 스프링부트 인증·인가 (53~75강)
 
 - 수업: https://www.slog.gg/p/14181
 - 참고 코드: [jhs512/p-14181-2](https://github.com/jhs512/p-14181-2)
-- 시작점: [praticeSecurity3](https://github.com/smj0617/praticeSecurity3)의 `014` 커밋 상태 (35~52강 결과)
+- 시작점: [practiceSecurity3](https://github.com/smj0617/practiceSecurity3)의 `014` 커밋 상태 (35~52강 결과)
 
 ## 실행 방법
 
